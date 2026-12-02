@@ -3,7 +3,7 @@
 Desenvolvedor Full Stack em **Teresina, PI** · graduando em **Ciência da Computação (UNINASSAU)**.
 Construo aplicações web de ponta a ponta com **Python / Django** no back-end, **TypeScript / Next.js / React** no front-end, bancos relacionais (**PostgreSQL / SQLite**) e pipelines de **IA rodando localmente**.
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-141413?style=flat-square&logo=vercel&logoColor=white)](https://portifolio-teylonkkjk.vercel.app)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-141413?style=flat-square&logo=vercel&logoColor=white)](https://portifolio-teylonkkjk.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/teylonoliveira/)
 [![Gmail](https://img.shields.io/badge/oteylon84%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:oteylon84@gmail.com)
 
