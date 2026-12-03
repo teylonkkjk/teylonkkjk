@@ -1,9 +1,11 @@
 ## Teylon Oliveira
 
-Desenvolvedor Full Stack em **Teresina, PI** · graduando em **Ciência da Computação (UNINASSAU)**.
-Construo aplicações web de ponta a ponta com **Python / Django** no back-end, **TypeScript / Next.js / React** no front-end, bancos relacionais (**PostgreSQL / SQLite**) e pipelines de **IA rodando localmente**.
+Desenvolvedor Full Stack &amp; Mobile iOS em **Teresina, PI** · graduando em **Ciência da Computação (UNINASSAU, 2028)**.  
+Construo sistemas completos de ponta a ponta — de aplicações web em **Python / Django** e **TypeScript / Next.js / React** com bancos relacionais (**PostgreSQL / SQLite / Prisma**) até apps nativos **iOS (Capacitor + Swift)** e pipelines de **IA &amp; automação (n8n, Ollama, RAG)**.
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-141413?style=flat-square&logo=vercel&logoColor=white)](https://portifolio-sigma-khaki.vercel.app/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-141413?style=flat-square&logo=vercel&logoColor=white)](https://portifolio-teylonkkjk.vercel.app/)
+[![CV PT-BR](https://img.shields.io/badge/CV%20PT--BR-FF5500?style=flat-square&logo=readthedocs&logoColor=white)](https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-PT.pdf)
+[![CV EN](https://img.shields.io/badge/CV%20EN-FF5500?style=flat-square&logo=readthedocs&logoColor=white)](https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-EN.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/teylonoliveira/)
 [![Gmail](https://img.shields.io/badge/oteylon84%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:oteylon84@gmail.com)
 
@@ -13,21 +15,23 @@ Construo aplicações web de ponta a ponta com **Python / Django** no back-end, 
 
 | Projeto | Stack | O que resolve |
 | :--- | :--- | :--- |
-| **[Vértice Finanças](https://github.com/teylonkkjk/vertice-financas)** | `Next.js` · `TypeScript` · `Prisma` · `SQLite/Postgres` | Gestão financeira em centavos (`BigInt`), cartões, metas, dívidas, relatórios PDF/XLSX e integração com a API da Reforma Tributária (CBS/IBS/IS). |
-| **[Taskflow](https://github.com/teylonkkjk/Gestao_Task_Setores)** | `Python` · `Django` · `PostgreSQL` | Gestão de tarefas multi-setor com controle estrito de permissões por cargo (RBAC). |
+| **[Vértice Finanças](https://github.com/teylonkkjk/vertice-financas)** | `Next.js` · `TypeScript` · `Prisma` · `SQLite/Postgres` | Gestão financeira em centavos (`BigInt`), isolamento LGPD, relatórios PDF/XLSX/CSV e integração com a API da Reforma Tributária (CBS/IBS/IS). |
+| **[Ubuntu 26.04 Mobile (iOS)](https://github.com/teylonkkjk/ubuntu-mobile-ios)** | `React 19` · `TypeScript` · `Capacitor 8` · `Swift` | Ambiente desktop Linux autossuficiente em tela cheia no iPhone com VFS IndexedDB, Browser Pro em Swift, Cofre AES-256, 39 apps e CI `.ipa`. |
+| **[NexoFin (iOS)](https://github.com/teylonkkjk/nexofin-ios)** | `React 19` · `TypeScript` · `Capacitor iOS` | Controle financeiro 100% offline para iPhone com score de saúde financeira, rateio exato de parcelas (1x–48x), regra 50/30/20 e importação CSV/OFX. |
+| **[TechStore](https://github.com/teylonkkjk/Tech-Store)** | `React` · `TypeScript` · `Node.js` · `Express` | E-commerce full-stack com catálogo filtrável, carrinho persistente com trava de estoque e painel administrativo com métricas. |
+| **[Taskflow](https://github.com/teylonkkjk/Gestao_Task_Setores)** | `Python` · `Django` · `PostgreSQL` | Gestão de tarefas e Dailies multi-setor com controle estrito de permissões por cargo (RBAC) e Kanban. |
 | **[Terça Feira](https://github.com/teylonkkjk/terca-feira)** | `Python` · `Whisper` · `Ollama` · `ChromaDB` | Assistente de voz 100% offline com transcrição local, LLM (Llama 3.1) e memória vetorial RAG. |
-| **[TT-ANABOLIC](https://github.com/teylonkkjk/TT-ANABOLIC)** | `Python` · `Django` · `SQLite` | E-commerce com checkout transacional (`@transaction.atomic`), controle de concorrência em estoque e notificações SMTP. |
+| **[Agente de Calendário IA](https://github.com/teylonkkjk/n8n-ai-calendar-agent)** | `n8n` · `Google Gemini` · `JavaScript` | Fluxo agêntico gerenciando Google Calendar (CRUD) via Tool Calling (7 ferramentas) e validação de horário comercial. |
 | **[Chatbot Local](https://github.com/teylonkkjk/CHAT-BOT-LOCAL)** | `Django` · `Ollama` · `SQLite` | Interface web em streaming conectada ao Ollama rodando localmente com histórico persistido. |
-| **[OSTREMBOLONO](https://github.com/teylonkkjk/ostrembolono)** | `React` · `Vite` · `Tailwind CSS` | Atlas interativo de exercícios de musculação com guias técnicos e filtros musculares. |
 
 ---
 
 ### Stack & Experiência
 
-- **Back-end & Banco:** Python, Django / DRF, Node.js, Next.js Route Handlers, PostgreSQL, SQLite, Prisma ORM, Zod
-- **Front-end:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML5, CSS3
-- **IA Local, Testes & Infra:** Ollama (Llama 3.1), OpenAI Whisper, ChromaDB, Vitest, Docker, Git
-- **Atuação recente:** Analista de Dados @ **Stringhini** (Mar–Mai 2026) · Técnico de TI @ **Miny Preço** (2022–2025)
+- **Back-end & Banco:** Python, Django / DRF, Node.js, Express, Next.js Route Handlers, PostgreSQL, SQLite, Prisma ORM, Zod
+- **Front-end & Mobile iOS:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, Capacitor 8, Swift (`WKWebView`), Xcode `.ipa` CI
+- **IA Local, Automação & Testes:** n8n (Tool Calling, MCP, RAG), Ollama (Llama 3.1), OpenAI Whisper, ChromaDB, Vitest, Docker, GitHub Actions
+- **Atuação recente:** Analista de Dados @ **Stringhini** (Mar–Mai 2026) · Técnico de TI @ **Miny Preço** (Jan 2022–Mar 2025)
 
 ---
 
