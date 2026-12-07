@@ -3,9 +3,9 @@
 Desenvolvedor Full Stack &amp; Mobile iOS em **Teresina, PI** · graduando em **Ciência da Computação (UNINASSAU, 2028)**.  
 Construo sistemas completos de ponta a ponta — de aplicações web em **Python (FastAPI &amp; Django)** e **TypeScript / Next.js / React** com bancos relacionais (**PostgreSQL / Redis / SQLite / Prisma**) até apps nativos **iOS (Capacitor + Swift)** e pipelines de **IA &amp; automação (n8n, Ollama, RAG)**.
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-141413?style=flat-square&logo=vercel&logoColor=white)](https://portifolio-teylonkkjk.vercel.app/)
-[![CV PT-BR](https://img.shields.io/badge/CV%20PT--BR-FF5500?style=flat-square&logo=readthedocs&logoColor=white)](https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-PT.pdf)
-[![CV EN](https://img.shields.io/badge/CV%20EN-FF5500?style=flat-square&logo=readthedocs&logoColor=white)](https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-EN.pdf)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-141413?style=flat-square&logo=vercel&logoColor=white)](https://portifolio-sigma-khaki.vercel.app/)
+[![CV PT-BR](https://img.shields.io/badge/CV%20PT--BR-FF5500?style=flat-square&logo=readthedocs&logoColor=white)](https://portifolio-sigma-khaki.vercel.app/cv/Teylon-Oliveira-CV-PT.pdf)
+[![CV EN](https://img.shields.io/badge/CV%20EN-FF5500?style=flat-square&logo=readthedocs&logoColor=white)](https://portifolio-sigma-khaki.vercel.app/cv/Teylon-Oliveira-CV-EN.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/teylonoliveira/)
 [![Gmail](https://img.shields.io/badge/oteylon84%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:oteylon84@gmail.com)
 
